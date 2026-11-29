@@ -1,28 +1,140 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-22T06:06:30Z",
+  "generatedAt": "2026-11-29T07:27:35Z",
   "coverage": {
-    "from": "2026-11-22",
-    "to": "2026-11-27"
+    "from": "2026-11-29",
+    "to": "2026-12-04"
   },
   "events": [
     {
-      "id": "2026-11-25-0030-aud-cpi",
-      "time": "2026-11-25T00:30:00Z",
-      "ccy": "AUD",
+      "id": "2026-11-30-0105-jpy-speech",
+      "time": "2026-11-30T01:05:00Z",
+      "ccy": "JPY",
+      "kind": "speech",
+      "major": false,
+      "window": {
+        "before": 5,
+        "after": null
+      },
+      "title": {
+        "fr": "Discours · BoJ (Ueda)",
+        "en": "Speech · BoJ (Ueda)"
+      },
+      "short": {
+        "fr": "BoJ (Ueda)",
+        "en": "BoJ (Ueda)"
+      },
+      "assets": {
+        "fr": "Paires en JPY (USD/JPY, EUR/JPY…)",
+        "en": "JPY pairs (USD/JPY, EUR/JPY…)"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "Une prise de parole publique d’un dirigeant de la Banque du Japon."
+          },
+          {
+            "label": "Pourquoi ça bouge",
+            "text": "Le marché guette le moindre indice sur les prochaines décisions de taux : une seule phrase peut faire bouger le yen."
+          },
+          {
+            "label": "À savoir",
+            "text": "Contrairement à une stat, on ne sait pas à quelle minute arrive la phrase qui compte, questions comprises."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "A public appearance by a the Bank of Japan policymaker."
+          },
+          {
+            "label": "Why it moves",
+            "text": "Markets look for any hint about the next rate decisions: a single line can move the yen."
+          },
+          {
+            "label": "Good to know",
+            "text": "Unlike a data release, you don’t know which minute the key line will come, Q&A included."
+          }
+        ]
+      },
+      "source": [
+        "BOJ Gov Ueda Speaks"
+      ]
+    },
+    {
+      "id": "2026-11-30-1330-cad-gdp",
+      "time": "2026-11-30T13:30:00Z",
+      "ccy": "CAD",
       "kind": "data",
-      "major": true,
+      "major": false,
       "window": {
         "before": 5,
         "after": 15
       },
       "title": {
-        "fr": "Inflation en Australie (CPI)",
-        "en": "Australia inflation (CPI)"
+        "fr": "Croissance au Canada (PIB)",
+        "en": "Canada growth (GDP)"
       },
       "short": {
-        "fr": "CPI AUD",
-        "en": "AUD CPI"
+        "fr": "PIB Canada",
+        "en": "Canada GDP"
+      },
+      "assets": {
+        "fr": "Paires en CAD (USD/CAD, CAD/JPY…)",
+        "en": "CAD pairs (USD/CAD, CAD/JPY…)"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "La mesure de la croissance de l’économie au Canada."
+          },
+          {
+            "label": "Pourquoi ça bouge",
+            "text": "Une surprise change la vision de l’économie et des taux de la Banque du Canada, et donc le dollar canadien."
+          },
+          {
+            "label": "À savoir",
+            "text": "Les estimations révisées surprennent en général moins que la première."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "The measure of economic growth in Canada."
+          },
+          {
+            "label": "Why it moves",
+            "text": "A surprise changes the view on the economy and on the Bank of Canada’s rates, and so the Canadian dollar."
+          },
+          {
+            "label": "Good to know",
+            "text": "Revised estimates usually surprise less than the first one."
+          }
+        ]
+      },
+      "source": [
+        "GDP m/m"
+      ]
+    },
+    {
+      "id": "2026-12-01-0815-aud-speech",
+      "time": "2026-12-01T08:15:00Z",
+      "ccy": "AUD",
+      "kind": "speech",
+      "major": false,
+      "window": {
+        "before": 5,
+        "after": null
+      },
+      "title": {
+        "fr": "Discours · RBA (Bullock)",
+        "en": "Speech · RBA (Bullock)"
+      },
+      "short": {
+        "fr": "RBA (Bullock)",
+        "en": "RBA (Bullock)"
       },
       "assets": {
         "fr": "Paires en AUD (AUD/USD, AUD/JPY…)",
@@ -32,11 +144,123 @@
         "fr": [
           {
             "label": "C’est quoi",
-            "text": "L’évolution des prix à la consommation en Australie."
+            "text": "Une prise de parole publique d’un dirigeant de la Banque de réserve d’Australie."
           },
           {
             "label": "Pourquoi ça bouge",
-            "text": "C’est l’un des chiffres que la Banque de réserve d’Australie surveille le plus pour fixer ses taux : une surprise change les attentes et fait bouger le dollar australien."
+            "text": "Le marché guette le moindre indice sur les prochaines décisions de taux : une seule phrase peut faire bouger le dollar australien."
+          },
+          {
+            "label": "À savoir",
+            "text": "Contrairement à une stat, on ne sait pas à quelle minute arrive la phrase qui compte, questions comprises."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "A public appearance by a the Reserve Bank of Australia policymaker."
+          },
+          {
+            "label": "Why it moves",
+            "text": "Markets look for any hint about the next rate decisions: a single line can move the Australian dollar."
+          },
+          {
+            "label": "Good to know",
+            "text": "Unlike a data release, you don’t know which minute the key line will come, Q&A included."
+          }
+        ]
+      },
+      "source": [
+        "RBA Gov Bullock Speaks"
+      ]
+    },
+    {
+      "id": "2026-12-02-0030-aud-gdp",
+      "time": "2026-12-02T00:30:00Z",
+      "ccy": "AUD",
+      "kind": "data",
+      "major": false,
+      "window": {
+        "before": 5,
+        "after": 15
+      },
+      "title": {
+        "fr": "Croissance en Australie (PIB)",
+        "en": "Australia growth (GDP)"
+      },
+      "short": {
+        "fr": "PIB AUD",
+        "en": "AUD GDP"
+      },
+      "assets": {
+        "fr": "Paires en AUD (AUD/USD, AUD/JPY…)",
+        "en": "AUD pairs (AUD/USD, AUD/JPY…)"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "La mesure de la croissance de l’économie en Australie."
+          },
+          {
+            "label": "Pourquoi ça bouge",
+            "text": "Une surprise change la vision de l’économie et des taux de la Banque de réserve d’Australie, et donc le dollar australien."
+          },
+          {
+            "label": "À savoir",
+            "text": "Les estimations révisées surprennent en général moins que la première."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "The measure of economic growth in Australia."
+          },
+          {
+            "label": "Why it moves",
+            "text": "A surprise changes the view on the economy and on the Reserve Bank of Australia’s rates, and so the Australian dollar."
+          },
+          {
+            "label": "Good to know",
+            "text": "Revised estimates usually surprise less than the first one."
+          }
+        ]
+      },
+      "source": [
+        "GDP q/q"
+      ]
+    },
+    {
+      "id": "2026-12-02-0730-chf-cpi",
+      "time": "2026-12-02T07:30:00Z",
+      "ccy": "CHF",
+      "kind": "data",
+      "major": true,
+      "window": {
+        "before": 5,
+        "after": 15
+      },
+      "title": {
+        "fr": "Inflation en Suisse (CPI)",
+        "en": "Switzerland inflation (CPI)"
+      },
+      "short": {
+        "fr": "CPI Suisse",
+        "en": "Swiss CPI"
+      },
+      "assets": {
+        "fr": "Paires en CHF (USD/CHF, EUR/CHF…)",
+        "en": "CHF pairs (USD/CHF, EUR/CHF…)"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "L’évolution des prix à la consommation en Suisse."
+          },
+          {
+            "label": "Pourquoi ça bouge",
+            "text": "C’est l’un des chiffres que la Banque nationale suisse surveille le plus pour fixer ses taux : une surprise change les attentes et fait bouger le franc suisse."
           },
           {
             "label": "À savoir",
@@ -46,11 +270,11 @@
         "en": [
           {
             "label": "What it is",
-            "text": "The change in consumer prices in Australia."
+            "text": "The change in consumer prices in Switzerland."
           },
           {
             "label": "Why it moves",
-            "text": "It’s one of the figures the Reserve Bank of Australia watches most when setting rates: a surprise shifts expectations and moves the Australian dollar."
+            "text": "It’s one of the figures the Swiss National Bank watches most when setting rates: a surprise shifts expectations and moves the Swiss franc."
           },
           {
             "label": "Good to know",
@@ -59,18 +283,73 @@
         ]
       },
       "source": [
-        "CPI m/m",
-        "CPI y/y",
-        "Trimmed Mean CPI m/m"
+        "CPI m/m"
+      ]
+    },
+    {
+      "id": "2026-12-04-1330-cad-jobs",
+      "time": "2026-12-04T13:30:00Z",
+      "ccy": "CAD",
+      "kind": "data",
+      "major": true,
+      "window": {
+        "before": 5,
+        "after": 15
+      },
+      "title": {
+        "fr": "Emploi au Canada",
+        "en": "Canada jobs report"
+      },
+      "short": {
+        "fr": "Emploi Canada",
+        "en": "Canada jobs"
+      },
+      "assets": {
+        "fr": "Paires en CAD (USD/CAD, CAD/JPY…)",
+        "en": "CAD pairs (USD/CAD, CAD/JPY…)"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "Les chiffres de l’emploi au Canada : créations d’emplois, chômage ou salaires selon la publication."
+          },
+          {
+            "label": "Pourquoi ça bouge",
+            "text": "La Banque du Canada les regarde de près pour décider de ses taux : une surprise fait souvent bouger le dollar canadien de façon nette."
+          },
+          {
+            "label": "À savoir",
+            "text": "Quand plusieurs chiffres tombent ensemble, la première réaction peut se retourner s’ils se contredisent."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "Employment figures for Canada: job creation, unemployment or wages depending on the release."
+          },
+          {
+            "label": "Why it moves",
+            "text": "The Bank of Canada watches them closely when setting rates: a surprise often moves the Canadian dollar sharply."
+          },
+          {
+            "label": "Good to know",
+            "text": "When several figures land together, the first move can reverse if they disagree."
+          }
+        ]
+      },
+      "source": [
+        "Employment Change",
+        "Unemployment Rate"
       ],
       "note": {
-        "fr": "3 chiffres publiés en même temps : CPI m/m, CPI y/y, Trimmed Mean CPI m/m.",
-        "en": "3 figures at once: CPI m/m, CPI y/y, Trimmed Mean CPI m/m."
+        "fr": "2 chiffres publiés en même temps : Employment Change, Unemployment Rate.",
+        "en": "2 figures at once: Employment Change, Unemployment Rate."
       }
     },
     {
-      "id": "2026-11-25-1330-usd-pce",
-      "time": "2026-11-25T13:30:00Z",
+      "id": "2026-12-04-1330-usd-nfp",
+      "time": "2026-12-04T13:30:00Z",
       "ccy": "USD",
       "kind": "data",
       "major": true,
@@ -79,12 +358,12 @@
         "after": 15
       },
       "title": {
-        "fr": "Inflation US (PCE)",
-        "en": "US inflation (PCE)"
+        "fr": "Emploi aux États-Unis (NFP)",
+        "en": "US jobs report (NFP)"
       },
       "short": {
-        "fr": "PCE US",
-        "en": "US PCE"
+        "fr": "NFP",
+        "en": "NFP"
       },
       "assets": {
         "fr": "Indices US · Or · Paires en USD",
@@ -94,191 +373,44 @@
         "fr": [
           {
             "label": "C’est quoi",
-            "text": "L’évolution des prix payés par les ménages américains, hors alimentation et énergie dans sa version « core »."
+            "text": "Le rapport mensuel sur l’emploi américain : créations d’emplois, taux de chômage et salaires."
           },
           {
             "label": "Pourquoi ça bouge",
-            "text": "C’est l’indicateur d’inflation que la Fed suit en priorité : une surprise fait bouger le dollar, les indices US et l’or."
+            "text": "C’est l’une des publications les plus suivies au monde : elle change la vision de la croissance et des taux de la Fed."
           },
           {
             "label": "À savoir",
-            "text": "L’inflation CPI, publiée avant, donne souvent une idée du chiffre, mais la première minute peut rester agitée."
+            "text": "Plusieurs chiffres tombent à la même seconde : les mouvements peuvent être violents et partir dans les deux sens."
           }
         ],
         "en": [
           {
             "label": "What it is",
-            "text": "The change in prices paid by US households, excluding food and energy in its “core” version."
+            "text": "The monthly US jobs report: job creation, unemployment rate and wages."
           },
           {
             "label": "Why it moves",
-            "text": "It’s the Fed’s preferred inflation gauge: a surprise moves the dollar, US indices and gold."
+            "text": "It’s one of the most watched releases in the world: it shifts the outlook for growth and Fed rates."
           },
           {
             "label": "Good to know",
-            "text": "CPI, released earlier, often hints at the number, but the first minute can still be choppy."
+            "text": "Several figures land at the same second: moves can be violent and go both ways."
           }
         ]
       },
       "source": [
-        "Core PCE Price Index m/m",
-        "Prelim GDP q/q"
+        "Average Hourly Earnings m/m",
+        "Non-Farm Employment Change",
+        "Unemployment Rate"
       ],
       "note": {
-        "fr": "2 chiffres publiés en même temps : Core PCE Price Index m/m, Prelim GDP q/q.",
-        "en": "2 figures at once: Core PCE Price Index m/m, Prelim GDP q/q."
+        "fr": "3 chiffres publiés en même temps : Average Hourly Earnings m/m, Non-Farm Employment Change, Unemployment Rate.",
+        "en": "3 figures at once: Average Hourly Earnings m/m, Non-Farm Employment Change, Unemployment Rate."
       }
     }
   ],
-  "notes": [
-    {
-      "id": "2026-11-22-jpy-holiday",
-      "date": "2026-11-22",
-      "ccy": "JPY",
-      "closed": false,
-      "short": false,
-      "kind": {
-        "fr": "Férié Japon",
-        "en": "Japan holiday"
-      },
-      "title": {
-        "fr": "Jour férié au Japon",
-        "en": "Japan bank holiday"
-      },
-      "sub": {
-        "fr": "Banques fermées · liquidité plus faible sur les paires en JPY",
-        "en": "Banks closed · thinner liquidity on JPY pairs"
-      },
-      "explain": {
-        "fr": [
-          {
-            "label": "C’est quoi",
-            "text": "Un jour férié au Japon : les banques et souvent la bourse locale sont fermées."
-          },
-          {
-            "label": "Ce que ça change",
-            "text": "Moins d’acteurs sur le marché : les paires en JPY sont plus calmes, avec parfois des spreads plus larges."
-          },
-          {
-            "label": "À savoir",
-            "text": "Les annonces de ce pays sont rares ce jour-là."
-          }
-        ],
-        "en": [
-          {
-            "label": "What it is",
-            "text": "A public holiday in Japan: banks and often the local exchange are closed."
-          },
-          {
-            "label": "What it changes",
-            "text": "Fewer participants: JPY pairs are quieter, sometimes with wider spreads."
-          },
-          {
-            "label": "Good to know",
-            "text": "Releases from this country are rare on that day."
-          }
-        ]
-      }
-    },
-    {
-      "id": "2026-11-26-usd-closed",
-      "date": "2026-11-26",
-      "ccy": "USD",
-      "closed": true,
-      "short": false,
-      "kind": {
-        "fr": "Férié US",
-        "en": "US holiday"
-      },
-      "title": {
-        "fr": "Thanksgiving",
-        "en": "Thanksgiving"
-      },
-      "sub": {
-        "fr": "Bourses US fermées · forex et or : très peu de volume",
-        "en": "US exchanges closed · FX and gold: very thin volume"
-      },
-      "explain": {
-        "fr": [
-          {
-            "label": "C’est quoi",
-            "text": "Un jour férié aux États-Unis : les bourses américaines sont fermées toute la journée."
-          },
-          {
-            "label": "Ce que ça change",
-            "text": "Le forex et l’or restent cotés, mais sans la plupart des acteurs américains : très peu de volume pendant la session de New York."
-          },
-          {
-            "label": "À savoir",
-            "text": "Peu de volume veut dire des spreads plus larges et des mouvements parfois erratiques."
-          }
-        ],
-        "en": [
-          {
-            "label": "What it is",
-            "text": "A US public holiday: US exchanges are closed all day."
-          },
-          {
-            "label": "What it changes",
-            "text": "FX and gold still trade, but without most US participants: very thin volume during the New York session."
-          },
-          {
-            "label": "Good to know",
-            "text": "Thin volume means wider spreads and sometimes erratic moves."
-          }
-        ]
-      }
-    },
-    {
-      "id": "2026-11-27-usd-early-close",
-      "time": "2026-11-27T18:00:00Z",
-      "ccy": "USD",
-      "closed": false,
-      "short": true,
-      "kind": {
-        "fr": "Séance courte",
-        "en": "Short session"
-      },
-      "title": {
-        "fr": "Clôture anticipée des bourses US",
-        "en": "Early close on US exchanges"
-      },
-      "sub": {
-        "fr": "Indices US · Or",
-        "en": "US indices · Gold"
-      },
-      "explain": {
-        "fr": [
-          {
-            "label": "C’est quoi",
-            "text": "Les bourses américaines ferment plus tôt que d’habitude ce jour-là, à 13:00 heure de New York."
-          },
-          {
-            "label": "Ce que ça change",
-            "text": "Séance américaine très courte, avec peu de volume. Le marché est souvent très calme, ou bouge sans vraie raison."
-          },
-          {
-            "label": "À savoir",
-            "text": "Vérifie l’heure de fermeture chez ton broker : elle peut différer de celle de la bourse."
-          }
-        ],
-        "en": [
-          {
-            "label": "What it is",
-            "text": "US exchanges close earlier than usual that day, at 13:00 New York time."
-          },
-          {
-            "label": "What it changes",
-            "text": "A very short US session with little volume. Markets are often very quiet, or move for no real reason."
-          },
-          {
-            "label": "Good to know",
-            "text": "Check your broker’s closing time: it can differ from the exchange’s."
-          }
-        ]
-      }
-    }
-  ],
+  "notes": [],
   "upcoming": [
     {
       "title": {
