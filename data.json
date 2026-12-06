@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T07:27:35Z",
+  "generatedAt": "2026-12-06T07:26:33Z",
   "coverage": {
-    "from": "2026-11-29",
-    "to": "2026-12-04"
+    "from": "2026-12-06",
+    "to": "2026-12-11"
   },
   "events": [
     {
-      "id": "2026-11-30-0105-jpy-speech",
-      "time": "2026-11-30T01:05:00Z",
-      "ccy": "JPY",
+      "id": "2026-12-07-1330-eur-speech",
+      "time": "2026-12-07T13:30:00Z",
+      "ccy": "EUR",
       "kind": "speech",
       "major": false,
       "window": {
@@ -17,26 +17,26 @@
         "after": null
       },
       "title": {
-        "fr": "Discours · BoJ (Ueda)",
-        "en": "Speech · BoJ (Ueda)"
+        "fr": "Discours · BCE (Cos)",
+        "en": "Speech · ECB (Cos)"
       },
       "short": {
-        "fr": "BoJ (Ueda)",
-        "en": "BoJ (Ueda)"
+        "fr": "BCE (Cos)",
+        "en": "ECB (Cos)"
       },
       "assets": {
-        "fr": "Paires en JPY (USD/JPY, EUR/JPY…)",
-        "en": "JPY pairs (USD/JPY, EUR/JPY…)"
+        "fr": "Paires en EUR (EUR/USD, EUR/GBP…)",
+        "en": "EUR pairs (EUR/USD, EUR/GBP…)"
       },
       "explain": {
         "fr": [
           {
             "label": "C’est quoi",
-            "text": "Une prise de parole publique d’un dirigeant de la Banque du Japon."
+            "text": "Une prise de parole publique d’un dirigeant de la BCE."
           },
           {
             "label": "Pourquoi ça bouge",
-            "text": "Le marché guette le moindre indice sur les prochaines décisions de taux : une seule phrase peut faire bouger le yen."
+            "text": "Le marché guette le moindre indice sur les prochaines décisions de taux : une seule phrase peut faire bouger l’euro."
           },
           {
             "label": "À savoir",
@@ -46,11 +46,11 @@
         "en": [
           {
             "label": "What it is",
-            "text": "A public appearance by a the Bank of Japan policymaker."
+            "text": "A public appearance by a the ECB policymaker."
           },
           {
             "label": "Why it moves",
-            "text": "Markets look for any hint about the next rate decisions: a single line can move the yen."
+            "text": "Markets look for any hint about the next rate decisions: a single line can move the euro."
           },
           {
             "label": "Good to know",
@@ -59,26 +59,261 @@
         ]
       },
       "source": [
-        "BOJ Gov Ueda Speaks"
+        "ECB President-Designate Hernandez de Cos Speaks"
       ]
     },
     {
-      "id": "2026-11-30-1330-cad-gdp",
-      "time": "2026-11-30T13:30:00Z",
-      "ccy": "CAD",
-      "kind": "data",
-      "major": false,
+      "id": "2026-12-08-0330-aud-rate",
+      "time": "2026-12-08T03:30:00Z",
+      "ccy": "AUD",
+      "kind": "rate",
+      "major": true,
       "window": {
         "before": 5,
-        "after": 15
+        "after": 90
       },
       "title": {
-        "fr": "Croissance au Canada (PIB)",
-        "en": "Canada growth (GDP)"
+        "fr": "Décision de taux de la Banque de réserve d’Australie",
+        "en": "RBA rate decision"
       },
       "short": {
-        "fr": "PIB Canada",
-        "en": "Canada GDP"
+        "fr": "Taux RBA",
+        "en": "RBA rates"
+      },
+      "assets": {
+        "fr": "Paires en AUD (AUD/USD, AUD/JPY…)",
+        "en": "AUD pairs (AUD/USD, AUD/JPY…)"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "La Banque de réserve d’Australie annonce son taux directeur et publie son communiqué."
+          },
+          {
+            "label": "Pourquoi ça bouge",
+            "text": "C’est l’événement le plus important pour le dollar australien : une surprise sur le taux ou sur le message fait bouger le marché en quelques secondes."
+          },
+          {
+            "label": "À savoir",
+            "text": "Une conférence de presse suit souvent : la volatilité peut revenir pendant l’heure qui suit."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "The Reserve Bank of Australia announces its policy rate and releases its statement."
+          },
+          {
+            "label": "Why it moves",
+            "text": "It’s the biggest event for the Australian dollar: a surprise on the rate or the message moves the market within seconds."
+          },
+          {
+            "label": "Good to know",
+            "text": "A press conference often follows: volatility can come back within the next hour."
+          }
+        ]
+      },
+      "source": [
+        "Cash Rate",
+        "RBA Rate Statement"
+      ],
+      "note": {
+        "fr": "2 chiffres publiés en même temps : Cash Rate, RBA Rate Statement.",
+        "en": "2 figures at once: Cash Rate, RBA Rate Statement."
+      }
+    },
+    {
+      "id": "2026-12-08-0430-aud-press",
+      "time": "2026-12-08T04:30:00Z",
+      "ccy": "AUD",
+      "kind": "rate",
+      "major": true,
+      "window": {
+        "before": 5,
+        "after": 90
+      },
+      "title": {
+        "fr": "Conférence de presse de la Banque de réserve d’Australie",
+        "en": "RBA press conference"
+      },
+      "short": {
+        "fr": "Conf. RBA",
+        "en": "RBA presser"
+      },
+      "assets": {
+        "fr": "Paires en AUD (AUD/USD, AUD/JPY…)",
+        "en": "AUD pairs (AUD/USD, AUD/JPY…)"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "Le patron de la Banque de réserve d’Australie explique la décision de taux et répond aux questions des journalistes."
+          },
+          {
+            "label": "Pourquoi ça bouge",
+            "text": "Le ton compte autant que la décision : une phrase sur la suite peut faire bouger fortement le dollar australien."
+          },
+          {
+            "label": "À savoir",
+            "text": "La volatilité peut durer toute la conférence, questions comprises."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "The head of the Reserve Bank of Australia explains the rate decision and takes questions from journalists."
+          },
+          {
+            "label": "Why it moves",
+            "text": "The tone matters as much as the decision: one line about what comes next can move the Australian dollar sharply."
+          },
+          {
+            "label": "Good to know",
+            "text": "Volatility can last for the whole conference, Q&A included."
+          }
+        ]
+      },
+      "source": [
+        "RBA Press Conference"
+      ]
+    },
+    {
+      "id": "2026-12-09-0100-nzd-rate",
+      "time": "2026-12-09T01:00:00Z",
+      "ccy": "NZD",
+      "kind": "rate",
+      "major": true,
+      "window": {
+        "before": 5,
+        "after": 90
+      },
+      "title": {
+        "fr": "Décision de taux de la banque centrale néo-zélandaise",
+        "en": "RBNZ rate decision"
+      },
+      "short": {
+        "fr": "Taux RBNZ",
+        "en": "RBNZ rates"
+      },
+      "assets": {
+        "fr": "Paires en NZD (NZD/USD, AUD/NZD…)",
+        "en": "NZD pairs (NZD/USD, AUD/NZD…)"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "La banque centrale néo-zélandaise annonce son taux directeur et publie son communiqué."
+          },
+          {
+            "label": "Pourquoi ça bouge",
+            "text": "C’est l’événement le plus important pour le dollar néo-zélandais : une surprise sur le taux ou sur le message fait bouger le marché en quelques secondes."
+          },
+          {
+            "label": "À savoir",
+            "text": "Une conférence de presse suit souvent : la volatilité peut revenir pendant l’heure qui suit."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "The Reserve Bank of New Zealand announces its policy rate and releases its statement."
+          },
+          {
+            "label": "Why it moves",
+            "text": "It’s the biggest event for the New Zealand dollar: a surprise on the rate or the message moves the market within seconds."
+          },
+          {
+            "label": "Good to know",
+            "text": "A press conference often follows: volatility can come back within the next hour."
+          }
+        ]
+      },
+      "source": [
+        "Official Cash Rate",
+        "RBNZ Monetary Policy Statement",
+        "RBNZ Rate Statement"
+      ],
+      "note": {
+        "fr": "3 chiffres publiés en même temps : Official Cash Rate, RBNZ Monetary Policy Statement, RBNZ Rate Statement.",
+        "en": "3 figures at once: Official Cash Rate, RBNZ Monetary Policy Statement, RBNZ Rate Statement."
+      }
+    },
+    {
+      "id": "2026-12-09-0200-nzd-press",
+      "time": "2026-12-09T02:00:00Z",
+      "ccy": "NZD",
+      "kind": "rate",
+      "major": true,
+      "window": {
+        "before": 5,
+        "after": 90
+      },
+      "title": {
+        "fr": "Conférence de presse de la banque centrale néo-zélandaise",
+        "en": "RBNZ press conference"
+      },
+      "short": {
+        "fr": "Conf. RBNZ",
+        "en": "RBNZ presser"
+      },
+      "assets": {
+        "fr": "Paires en NZD (NZD/USD, AUD/NZD…)",
+        "en": "NZD pairs (NZD/USD, AUD/NZD…)"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "Le patron de la banque centrale néo-zélandaise explique la décision de taux et répond aux questions des journalistes."
+          },
+          {
+            "label": "Pourquoi ça bouge",
+            "text": "Le ton compte autant que la décision : une phrase sur la suite peut faire bouger fortement le dollar néo-zélandais."
+          },
+          {
+            "label": "À savoir",
+            "text": "La volatilité peut durer toute la conférence, questions comprises."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "The head of the Reserve Bank of New Zealand explains the rate decision and takes questions from journalists."
+          },
+          {
+            "label": "Why it moves",
+            "text": "The tone matters as much as the decision: one line about what comes next can move the New Zealand dollar sharply."
+          },
+          {
+            "label": "Good to know",
+            "text": "Volatility can last for the whole conference, Q&A included."
+          }
+        ]
+      },
+      "source": [
+        "RBNZ Press Conference"
+      ]
+    },
+    {
+      "id": "2026-12-09-1445-cad-rate",
+      "time": "2026-12-09T14:45:00Z",
+      "ccy": "CAD",
+      "kind": "rate",
+      "major": true,
+      "window": {
+        "before": 5,
+        "after": 90
+      },
+      "title": {
+        "fr": "Décision de taux de la Banque du Canada",
+        "en": "BoC rate decision"
+      },
+      "short": {
+        "fr": "Taux BoC",
+        "en": "BoC rates"
       },
       "assets": {
         "fr": "Paires en CAD (USD/CAD, CAD/JPY…)",
@@ -88,11 +323,426 @@
         "fr": [
           {
             "label": "C’est quoi",
-            "text": "La mesure de la croissance de l’économie au Canada."
+            "text": "La Banque du Canada annonce son taux directeur et publie son communiqué."
           },
           {
             "label": "Pourquoi ça bouge",
-            "text": "Une surprise change la vision de l’économie et des taux de la Banque du Canada, et donc le dollar canadien."
+            "text": "C’est l’événement le plus important pour le dollar canadien : une surprise sur le taux ou sur le message fait bouger le marché en quelques secondes."
+          },
+          {
+            "label": "À savoir",
+            "text": "Une conférence de presse suit souvent : la volatilité peut revenir pendant l’heure qui suit."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "The Bank of Canada announces its policy rate and releases its statement."
+          },
+          {
+            "label": "Why it moves",
+            "text": "It’s the biggest event for the Canadian dollar: a surprise on the rate or the message moves the market within seconds."
+          },
+          {
+            "label": "Good to know",
+            "text": "A press conference often follows: volatility can come back within the next hour."
+          }
+        ]
+      },
+      "source": [
+        "BOC Rate Statement",
+        "Overnight Rate"
+      ],
+      "note": {
+        "fr": "2 chiffres publiés en même temps : BOC Rate Statement, Overnight Rate.",
+        "en": "2 figures at once: BOC Rate Statement, Overnight Rate."
+      }
+    },
+    {
+      "id": "2026-12-09-1530-cad-press",
+      "time": "2026-12-09T15:30:00Z",
+      "ccy": "CAD",
+      "kind": "rate",
+      "major": true,
+      "window": {
+        "before": 5,
+        "after": 90
+      },
+      "title": {
+        "fr": "Conférence de presse de la Banque du Canada",
+        "en": "BoC press conference"
+      },
+      "short": {
+        "fr": "Conf. BoC",
+        "en": "BoC presser"
+      },
+      "assets": {
+        "fr": "Paires en CAD (USD/CAD, CAD/JPY…)",
+        "en": "CAD pairs (USD/CAD, CAD/JPY…)"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "Le patron de la Banque du Canada explique la décision de taux et répond aux questions des journalistes."
+          },
+          {
+            "label": "Pourquoi ça bouge",
+            "text": "Le ton compte autant que la décision : une phrase sur la suite peut faire bouger fortement le dollar canadien."
+          },
+          {
+            "label": "À savoir",
+            "text": "La volatilité peut durer toute la conférence, questions comprises."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "The head of the Bank of Canada explains the rate decision and takes questions from journalists."
+          },
+          {
+            "label": "Why it moves",
+            "text": "The tone matters as much as the decision: one line about what comes next can move the Canadian dollar sharply."
+          },
+          {
+            "label": "Good to know",
+            "text": "Volatility can last for the whole conference, Q&A included."
+          }
+        ]
+      },
+      "source": [
+        "BOC Press Conference"
+      ]
+    },
+    {
+      "id": "2026-12-09-1900-usd-rate",
+      "time": "2026-12-09T19:00:00Z",
+      "ccy": "USD",
+      "kind": "rate",
+      "major": true,
+      "window": {
+        "before": 5,
+        "after": 90
+      },
+      "title": {
+        "fr": "Décision de taux de la Fed",
+        "en": "Fed rate decision"
+      },
+      "short": {
+        "fr": "Taux Fed",
+        "en": "Fed rates"
+      },
+      "assets": {
+        "fr": "Indices US · Or · Paires en USD",
+        "en": "US indices · Gold · USD pairs"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "La Fed annonce son taux directeur et publie son communiqué."
+          },
+          {
+            "label": "Pourquoi ça bouge",
+            "text": "C’est l’événement le plus important pour le dollar : une surprise sur le taux ou sur le message fait bouger le marché en quelques secondes."
+          },
+          {
+            "label": "À savoir",
+            "text": "Une conférence de presse suit souvent : la volatilité peut revenir pendant l’heure qui suit."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "The Fed announces its policy rate and releases its statement."
+          },
+          {
+            "label": "Why it moves",
+            "text": "It’s the biggest event for the dollar: a surprise on the rate or the message moves the market within seconds."
+          },
+          {
+            "label": "Good to know",
+            "text": "A press conference often follows: volatility can come back within the next hour."
+          }
+        ]
+      },
+      "source": [
+        "Federal Funds Rate",
+        "FOMC Economic Projections",
+        "FOMC Statement"
+      ],
+      "note": {
+        "fr": "3 chiffres publiés en même temps : Federal Funds Rate, FOMC Economic Projections, FOMC Statement.",
+        "en": "3 figures at once: Federal Funds Rate, FOMC Economic Projections, FOMC Statement."
+      }
+    },
+    {
+      "id": "2026-12-09-1930-usd-press",
+      "time": "2026-12-09T19:30:00Z",
+      "ccy": "USD",
+      "kind": "rate",
+      "major": true,
+      "window": {
+        "before": 5,
+        "after": 90
+      },
+      "title": {
+        "fr": "Conférence de presse de la Fed",
+        "en": "Fed press conference"
+      },
+      "short": {
+        "fr": "Conf. Fed",
+        "en": "Fed presser"
+      },
+      "assets": {
+        "fr": "Indices US · Or · Paires en USD",
+        "en": "US indices · Gold · USD pairs"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "Le patron de la Fed explique la décision de taux et répond aux questions des journalistes."
+          },
+          {
+            "label": "Pourquoi ça bouge",
+            "text": "Le ton compte autant que la décision : une phrase sur la suite peut faire bouger fortement le dollar."
+          },
+          {
+            "label": "À savoir",
+            "text": "La volatilité peut durer toute la conférence, questions comprises."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "The head of the Fed explains the rate decision and takes questions from journalists."
+          },
+          {
+            "label": "Why it moves",
+            "text": "The tone matters as much as the decision: one line about what comes next can move the dollar sharply."
+          },
+          {
+            "label": "Good to know",
+            "text": "Volatility can last for the whole conference, Q&A included."
+          }
+        ]
+      },
+      "source": [
+        "FOMC Press Conference"
+      ]
+    },
+    {
+      "id": "2026-12-10-0830-chf-rate",
+      "time": "2026-12-10T08:30:00Z",
+      "ccy": "CHF",
+      "kind": "rate",
+      "major": true,
+      "window": {
+        "before": 5,
+        "after": 90
+      },
+      "title": {
+        "fr": "Décision de taux de la Banque nationale suisse",
+        "en": "SNB rate decision"
+      },
+      "short": {
+        "fr": "Taux BNS",
+        "en": "SNB rates"
+      },
+      "assets": {
+        "fr": "Paires en CHF (USD/CHF, EUR/CHF…)",
+        "en": "CHF pairs (USD/CHF, EUR/CHF…)"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "La Banque nationale suisse annonce son taux directeur et publie son communiqué."
+          },
+          {
+            "label": "Pourquoi ça bouge",
+            "text": "C’est l’événement le plus important pour le franc suisse : une surprise sur le taux ou sur le message fait bouger le marché en quelques secondes."
+          },
+          {
+            "label": "À savoir",
+            "text": "Une conférence de presse suit souvent : la volatilité peut revenir pendant l’heure qui suit."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "The Swiss National Bank announces its policy rate and releases its statement."
+          },
+          {
+            "label": "Why it moves",
+            "text": "It’s the biggest event for the Swiss franc: a surprise on the rate or the message moves the market within seconds."
+          },
+          {
+            "label": "Good to know",
+            "text": "A press conference often follows: volatility can come back within the next hour."
+          }
+        ]
+      },
+      "source": [
+        "SNB Monetary Policy Assessment",
+        "SNB Policy Rate"
+      ],
+      "note": {
+        "fr": "2 chiffres publiés en même temps : SNB Monetary Policy Assessment, SNB Policy Rate.",
+        "en": "2 figures at once: SNB Monetary Policy Assessment, SNB Policy Rate."
+      }
+    },
+    {
+      "id": "2026-12-10-0900-chf-press",
+      "time": "2026-12-10T09:00:00Z",
+      "ccy": "CHF",
+      "kind": "rate",
+      "major": true,
+      "window": {
+        "before": 5,
+        "after": 90
+      },
+      "title": {
+        "fr": "Conférence de presse de la Banque nationale suisse",
+        "en": "SNB press conference"
+      },
+      "short": {
+        "fr": "Conf. BNS",
+        "en": "SNB presser"
+      },
+      "assets": {
+        "fr": "Paires en CHF (USD/CHF, EUR/CHF…)",
+        "en": "CHF pairs (USD/CHF, EUR/CHF…)"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "Le patron de la Banque nationale suisse explique la décision de taux et répond aux questions des journalistes."
+          },
+          {
+            "label": "Pourquoi ça bouge",
+            "text": "Le ton compte autant que la décision : une phrase sur la suite peut faire bouger fortement le franc suisse."
+          },
+          {
+            "label": "À savoir",
+            "text": "La volatilité peut durer toute la conférence, questions comprises."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "The head of the Swiss National Bank explains the rate decision and takes questions from journalists."
+          },
+          {
+            "label": "Why it moves",
+            "text": "The tone matters as much as the decision: one line about what comes next can move the Swiss franc sharply."
+          },
+          {
+            "label": "Good to know",
+            "text": "Volatility can last for the whole conference, Q&A included."
+          }
+        ]
+      },
+      "source": [
+        "SNB Press Conference"
+      ]
+    },
+    {
+      "id": "2026-12-10-1330-usd-cpi",
+      "time": "2026-12-10T13:30:00Z",
+      "ccy": "USD",
+      "kind": "data",
+      "major": true,
+      "window": {
+        "before": 5,
+        "after": 15
+      },
+      "title": {
+        "fr": "Inflation aux États-Unis (CPI)",
+        "en": "US inflation (CPI)"
+      },
+      "short": {
+        "fr": "CPI US",
+        "en": "US CPI"
+      },
+      "assets": {
+        "fr": "Indices US · Or · Paires en USD",
+        "en": "US indices · Gold · USD pairs"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "L’évolution des prix à la consommation aux États-Unis."
+          },
+          {
+            "label": "Pourquoi ça bouge",
+            "text": "C’est l’un des chiffres que la Fed surveille le plus pour fixer ses taux : une surprise change les attentes et fait bouger le dollar."
+          },
+          {
+            "label": "À savoir",
+            "text": "Plusieurs mesures tombent souvent en même temps : la première réaction peut se retourner si elles se contredisent."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "The change in consumer prices in US."
+          },
+          {
+            "label": "Why it moves",
+            "text": "It’s one of the figures the Fed watches most when setting rates: a surprise shifts expectations and moves the dollar."
+          },
+          {
+            "label": "Good to know",
+            "text": "Several measures often land at once: the first move can reverse if they disagree."
+          }
+        ]
+      },
+      "source": [
+        "Core CPI m/m",
+        "Core CPI y/y",
+        "CPI m/m",
+        "CPI y/y"
+      ],
+      "note": {
+        "fr": "4 chiffres publiés en même temps : Core CPI m/m, Core CPI y/y, CPI m/m, CPI y/y.",
+        "en": "4 figures at once: Core CPI m/m, Core CPI y/y, CPI m/m, CPI y/y."
+      }
+    },
+    {
+      "id": "2026-12-11-0700-gbp-gdp",
+      "time": "2026-12-11T07:00:00Z",
+      "ccy": "GBP",
+      "kind": "data",
+      "major": false,
+      "window": {
+        "before": 5,
+        "after": 15
+      },
+      "title": {
+        "fr": "Croissance au Royaume-Uni (PIB)",
+        "en": "UK growth (GDP)"
+      },
+      "short": {
+        "fr": "PIB UK",
+        "en": "UK GDP"
+      },
+      "assets": {
+        "fr": "Paires en GBP (GBP/USD, EUR/GBP…)",
+        "en": "GBP pairs (GBP/USD, EUR/GBP…)"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "La mesure de la croissance de l’économie au Royaume-Uni."
+          },
+          {
+            "label": "Pourquoi ça bouge",
+            "text": "Une surprise change la vision de l’économie et des taux de la Banque d’Angleterre, et donc la livre."
           },
           {
             "label": "À savoir",
@@ -102,11 +752,11 @@
         "en": [
           {
             "label": "What it is",
-            "text": "The measure of economic growth in Canada."
+            "text": "The measure of economic growth in UK."
           },
           {
             "label": "Why it moves",
-            "text": "A surprise changes the view on the economy and on the Bank of Canada’s rates, and so the Canadian dollar."
+            "text": "A surprise changes the view on the economy and on the Bank of England’s rates, and so the pound."
           },
           {
             "label": "Good to know",
@@ -117,300 +767,59 @@
       "source": [
         "GDP m/m"
       ]
-    },
+    }
+  ],
+  "notes": [
     {
-      "id": "2026-12-01-0815-aud-speech",
-      "time": "2026-12-01T08:15:00Z",
-      "ccy": "AUD",
-      "kind": "speech",
-      "major": false,
-      "window": {
-        "before": 5,
-        "after": null
+      "id": "2026-12-08-eur-holiday",
+      "date": "2026-12-08",
+      "ccy": "EUR",
+      "closed": false,
+      "short": false,
+      "kind": {
+        "fr": "Férié zone euro",
+        "en": "Eurozone holiday"
       },
       "title": {
-        "fr": "Discours · RBA (Bullock)",
-        "en": "Speech · RBA (Bullock)"
+        "fr": "Jour férié en zone euro",
+        "en": "Eurozone bank holiday"
       },
-      "short": {
-        "fr": "RBA (Bullock)",
-        "en": "RBA (Bullock)"
-      },
-      "assets": {
-        "fr": "Paires en AUD (AUD/USD, AUD/JPY…)",
-        "en": "AUD pairs (AUD/USD, AUD/JPY…)"
+      "sub": {
+        "fr": "Banques fermées · liquidité plus faible sur les paires en EUR",
+        "en": "Banks closed · thinner liquidity on EUR pairs"
       },
       "explain": {
         "fr": [
           {
             "label": "C’est quoi",
-            "text": "Une prise de parole publique d’un dirigeant de la Banque de réserve d’Australie."
+            "text": "Un jour férié en zone euro : les banques et souvent la bourse locale sont fermées."
           },
           {
-            "label": "Pourquoi ça bouge",
-            "text": "Le marché guette le moindre indice sur les prochaines décisions de taux : une seule phrase peut faire bouger le dollar australien."
+            "label": "Ce que ça change",
+            "text": "Moins d’acteurs sur le marché : les paires en EUR sont plus calmes, avec parfois des spreads plus larges."
           },
           {
             "label": "À savoir",
-            "text": "Contrairement à une stat, on ne sait pas à quelle minute arrive la phrase qui compte, questions comprises."
+            "text": "Les annonces de ce pays sont rares ce jour-là."
           }
         ],
         "en": [
           {
             "label": "What it is",
-            "text": "A public appearance by a the Reserve Bank of Australia policymaker."
+            "text": "A public holiday in Eurozone: banks and often the local exchange are closed."
           },
           {
-            "label": "Why it moves",
-            "text": "Markets look for any hint about the next rate decisions: a single line can move the Australian dollar."
-          },
-          {
-            "label": "Good to know",
-            "text": "Unlike a data release, you don’t know which minute the key line will come, Q&A included."
-          }
-        ]
-      },
-      "source": [
-        "RBA Gov Bullock Speaks"
-      ]
-    },
-    {
-      "id": "2026-12-02-0030-aud-gdp",
-      "time": "2026-12-02T00:30:00Z",
-      "ccy": "AUD",
-      "kind": "data",
-      "major": false,
-      "window": {
-        "before": 5,
-        "after": 15
-      },
-      "title": {
-        "fr": "Croissance en Australie (PIB)",
-        "en": "Australia growth (GDP)"
-      },
-      "short": {
-        "fr": "PIB AUD",
-        "en": "AUD GDP"
-      },
-      "assets": {
-        "fr": "Paires en AUD (AUD/USD, AUD/JPY…)",
-        "en": "AUD pairs (AUD/USD, AUD/JPY…)"
-      },
-      "explain": {
-        "fr": [
-          {
-            "label": "C’est quoi",
-            "text": "La mesure de la croissance de l’économie en Australie."
-          },
-          {
-            "label": "Pourquoi ça bouge",
-            "text": "Une surprise change la vision de l’économie et des taux de la Banque de réserve d’Australie, et donc le dollar australien."
-          },
-          {
-            "label": "À savoir",
-            "text": "Les estimations révisées surprennent en général moins que la première."
-          }
-        ],
-        "en": [
-          {
-            "label": "What it is",
-            "text": "The measure of economic growth in Australia."
-          },
-          {
-            "label": "Why it moves",
-            "text": "A surprise changes the view on the economy and on the Reserve Bank of Australia’s rates, and so the Australian dollar."
+            "label": "What it changes",
+            "text": "Fewer participants: EUR pairs are quieter, sometimes with wider spreads."
           },
           {
             "label": "Good to know",
-            "text": "Revised estimates usually surprise less than the first one."
+            "text": "Releases from this country are rare on that day."
           }
         ]
-      },
-      "source": [
-        "GDP q/q"
-      ]
-    },
-    {
-      "id": "2026-12-02-0730-chf-cpi",
-      "time": "2026-12-02T07:30:00Z",
-      "ccy": "CHF",
-      "kind": "data",
-      "major": true,
-      "window": {
-        "before": 5,
-        "after": 15
-      },
-      "title": {
-        "fr": "Inflation en Suisse (CPI)",
-        "en": "Switzerland inflation (CPI)"
-      },
-      "short": {
-        "fr": "CPI Suisse",
-        "en": "Swiss CPI"
-      },
-      "assets": {
-        "fr": "Paires en CHF (USD/CHF, EUR/CHF…)",
-        "en": "CHF pairs (USD/CHF, EUR/CHF…)"
-      },
-      "explain": {
-        "fr": [
-          {
-            "label": "C’est quoi",
-            "text": "L’évolution des prix à la consommation en Suisse."
-          },
-          {
-            "label": "Pourquoi ça bouge",
-            "text": "C’est l’un des chiffres que la Banque nationale suisse surveille le plus pour fixer ses taux : une surprise change les attentes et fait bouger le franc suisse."
-          },
-          {
-            "label": "À savoir",
-            "text": "Plusieurs mesures tombent souvent en même temps : la première réaction peut se retourner si elles se contredisent."
-          }
-        ],
-        "en": [
-          {
-            "label": "What it is",
-            "text": "The change in consumer prices in Switzerland."
-          },
-          {
-            "label": "Why it moves",
-            "text": "It’s one of the figures the Swiss National Bank watches most when setting rates: a surprise shifts expectations and moves the Swiss franc."
-          },
-          {
-            "label": "Good to know",
-            "text": "Several measures often land at once: the first move can reverse if they disagree."
-          }
-        ]
-      },
-      "source": [
-        "CPI m/m"
-      ]
-    },
-    {
-      "id": "2026-12-04-1330-cad-jobs",
-      "time": "2026-12-04T13:30:00Z",
-      "ccy": "CAD",
-      "kind": "data",
-      "major": true,
-      "window": {
-        "before": 5,
-        "after": 15
-      },
-      "title": {
-        "fr": "Emploi au Canada",
-        "en": "Canada jobs report"
-      },
-      "short": {
-        "fr": "Emploi Canada",
-        "en": "Canada jobs"
-      },
-      "assets": {
-        "fr": "Paires en CAD (USD/CAD, CAD/JPY…)",
-        "en": "CAD pairs (USD/CAD, CAD/JPY…)"
-      },
-      "explain": {
-        "fr": [
-          {
-            "label": "C’est quoi",
-            "text": "Les chiffres de l’emploi au Canada : créations d’emplois, chômage ou salaires selon la publication."
-          },
-          {
-            "label": "Pourquoi ça bouge",
-            "text": "La Banque du Canada les regarde de près pour décider de ses taux : une surprise fait souvent bouger le dollar canadien de façon nette."
-          },
-          {
-            "label": "À savoir",
-            "text": "Quand plusieurs chiffres tombent ensemble, la première réaction peut se retourner s’ils se contredisent."
-          }
-        ],
-        "en": [
-          {
-            "label": "What it is",
-            "text": "Employment figures for Canada: job creation, unemployment or wages depending on the release."
-          },
-          {
-            "label": "Why it moves",
-            "text": "The Bank of Canada watches them closely when setting rates: a surprise often moves the Canadian dollar sharply."
-          },
-          {
-            "label": "Good to know",
-            "text": "When several figures land together, the first move can reverse if they disagree."
-          }
-        ]
-      },
-      "source": [
-        "Employment Change",
-        "Unemployment Rate"
-      ],
-      "note": {
-        "fr": "2 chiffres publiés en même temps : Employment Change, Unemployment Rate.",
-        "en": "2 figures at once: Employment Change, Unemployment Rate."
-      }
-    },
-    {
-      "id": "2026-12-04-1330-usd-nfp",
-      "time": "2026-12-04T13:30:00Z",
-      "ccy": "USD",
-      "kind": "data",
-      "major": true,
-      "window": {
-        "before": 5,
-        "after": 15
-      },
-      "title": {
-        "fr": "Emploi aux États-Unis (NFP)",
-        "en": "US jobs report (NFP)"
-      },
-      "short": {
-        "fr": "NFP",
-        "en": "NFP"
-      },
-      "assets": {
-        "fr": "Indices US · Or · Paires en USD",
-        "en": "US indices · Gold · USD pairs"
-      },
-      "explain": {
-        "fr": [
-          {
-            "label": "C’est quoi",
-            "text": "Le rapport mensuel sur l’emploi américain : créations d’emplois, taux de chômage et salaires."
-          },
-          {
-            "label": "Pourquoi ça bouge",
-            "text": "C’est l’une des publications les plus suivies au monde : elle change la vision de la croissance et des taux de la Fed."
-          },
-          {
-            "label": "À savoir",
-            "text": "Plusieurs chiffres tombent à la même seconde : les mouvements peuvent être violents et partir dans les deux sens."
-          }
-        ],
-        "en": [
-          {
-            "label": "What it is",
-            "text": "The monthly US jobs report: job creation, unemployment rate and wages."
-          },
-          {
-            "label": "Why it moves",
-            "text": "It’s one of the most watched releases in the world: it shifts the outlook for growth and Fed rates."
-          },
-          {
-            "label": "Good to know",
-            "text": "Several figures land at the same second: moves can be violent and go both ways."
-          }
-        ]
-      },
-      "source": [
-        "Average Hourly Earnings m/m",
-        "Non-Farm Employment Change",
-        "Unemployment Rate"
-      ],
-      "note": {
-        "fr": "3 chiffres publiés en même temps : Average Hourly Earnings m/m, Non-Farm Employment Change, Unemployment Rate.",
-        "en": "3 figures at once: Average Hourly Earnings m/m, Non-Farm Employment Change, Unemployment Rate."
       }
     }
   ],
-  "notes": [],
   "upcoming": [
     {
       "title": {
