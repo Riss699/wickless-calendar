@@ -1,28 +1,28 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T03:56:46Z",
+  "generatedAt": "2026-12-20T08:11:17Z",
   "coverage": {
-    "from": "2026-12-13",
-    "to": "2026-12-18"
+    "from": "2026-12-20",
+    "to": "2026-12-25"
   },
   "events": [
     {
-      "id": "2026-12-14-1330-cad-cpi",
-      "time": "2026-12-14T13:30:00Z",
+      "id": "2026-12-23-1330-cad-gdp",
+      "time": "2026-12-23T13:30:00Z",
       "ccy": "CAD",
       "kind": "data",
-      "major": true,
+      "major": false,
       "window": {
         "before": 5,
         "after": 15
       },
       "title": {
-        "fr": "Inflation au Canada (CPI)",
-        "en": "Canada inflation (CPI)"
+        "fr": "Croissance au Canada (PIB)",
+        "en": "Canada growth (GDP)"
       },
       "short": {
-        "fr": "CPI Canada",
-        "en": "Canada CPI"
+        "fr": "PIB Canada",
+        "en": "Canada GDP"
       },
       "assets": {
         "fr": "Paires en CAD (USD/CAD, CAD/JPY…)",
@@ -32,307 +32,11 @@
         "fr": [
           {
             "label": "C’est quoi",
-            "text": "L’évolution des prix à la consommation au Canada."
+            "text": "La mesure de la croissance de l’économie au Canada."
           },
           {
             "label": "Pourquoi ça bouge",
-            "text": "C’est l’un des chiffres que la Banque du Canada surveille le plus pour fixer ses taux : une surprise change les attentes et fait bouger le dollar canadien."
-          },
-          {
-            "label": "À savoir",
-            "text": "Plusieurs mesures tombent souvent en même temps : la première réaction peut se retourner si elles se contredisent."
-          }
-        ],
-        "en": [
-          {
-            "label": "What it is",
-            "text": "The change in consumer prices in Canada."
-          },
-          {
-            "label": "Why it moves",
-            "text": "It’s one of the figures the Bank of Canada watches most when setting rates: a surprise shifts expectations and moves the Canadian dollar."
-          },
-          {
-            "label": "Good to know",
-            "text": "Several measures often land at once: the first move can reverse if they disagree."
-          }
-        ]
-      },
-      "source": [
-        "CPI m/m",
-        "Median CPI y/y",
-        "Trimmed CPI y/y"
-      ],
-      "note": {
-        "fr": "3 chiffres publiés en même temps : CPI m/m, Median CPI y/y, Trimmed CPI y/y.",
-        "en": "3 figures at once: CPI m/m, Median CPI y/y, Trimmed CPI y/y."
-      }
-    },
-    {
-      "id": "2026-12-15-0700-gbp-jobs",
-      "time": "2026-12-15T07:00:00Z",
-      "ccy": "GBP",
-      "kind": "data",
-      "major": true,
-      "window": {
-        "before": 5,
-        "after": 15
-      },
-      "title": {
-        "fr": "Emploi au Royaume-Uni",
-        "en": "UK jobs report"
-      },
-      "short": {
-        "fr": "Emploi UK",
-        "en": "UK jobs"
-      },
-      "assets": {
-        "fr": "Paires en GBP (GBP/USD, EUR/GBP…)",
-        "en": "GBP pairs (GBP/USD, EUR/GBP…)"
-      },
-      "explain": {
-        "fr": [
-          {
-            "label": "C’est quoi",
-            "text": "Les chiffres de l’emploi au Royaume-Uni : créations d’emplois, chômage ou salaires selon la publication."
-          },
-          {
-            "label": "Pourquoi ça bouge",
-            "text": "La Banque d’Angleterre les regarde de près pour décider de ses taux : une surprise fait souvent bouger la livre de façon nette."
-          },
-          {
-            "label": "À savoir",
-            "text": "Quand plusieurs chiffres tombent ensemble, la première réaction peut se retourner s’ils se contredisent."
-          }
-        ],
-        "en": [
-          {
-            "label": "What it is",
-            "text": "Employment figures for UK: job creation, unemployment or wages depending on the release."
-          },
-          {
-            "label": "Why it moves",
-            "text": "The Bank of England watches them closely when setting rates: a surprise often moves the pound sharply."
-          },
-          {
-            "label": "Good to know",
-            "text": "When several figures land together, the first move can reverse if they disagree."
-          }
-        ]
-      },
-      "source": [
-        "Unemployment Rate"
-      ]
-    },
-    {
-      "id": "2026-12-15-1330-usd-ppi",
-      "time": "2026-12-15T13:30:00Z",
-      "ccy": "USD",
-      "kind": "data",
-      "major": false,
-      "window": {
-        "before": 5,
-        "after": 15
-      },
-      "title": {
-        "fr": "Prix à la production aux États-Unis",
-        "en": "US producer prices (PPI)"
-      },
-      "short": {
-        "fr": "PPI US",
-        "en": "US PPI"
-      },
-      "assets": {
-        "fr": "Indices US · Or · Paires en USD",
-        "en": "US indices · Gold · USD pairs"
-      },
-      "explain": {
-        "fr": [
-          {
-            "label": "C’est quoi",
-            "text": "L’évolution des prix payés aux producteurs aux États-Unis."
-          },
-          {
-            "label": "Pourquoi ça bouge",
-            "text": "Une hausse peut se retrouver plus tard dans les prix à la consommation : le marché y voit un signal sur l’inflation et les taux."
-          },
-          {
-            "label": "À savoir",
-            "text": "Souvent moins suivi que le CPI, mais il peut surprendre."
-          }
-        ],
-        "en": [
-          {
-            "label": "What it is",
-            "text": "The change in prices received by producers in US."
-          },
-          {
-            "label": "Why it moves",
-            "text": "Rises can later feed into consumer prices: markets read it as a signal on inflation and rates."
-          },
-          {
-            "label": "Good to know",
-            "text": "Usually less watched than CPI, but it can surprise."
-          }
-        ]
-      },
-      "source": [
-        "Core PPI m/m",
-        "PPI m/m"
-      ],
-      "note": {
-        "fr": "2 chiffres publiés en même temps : Core PPI m/m, PPI m/m.",
-        "en": "2 figures at once: Core PPI m/m, PPI m/m."
-      }
-    },
-    {
-      "id": "2026-12-16-0700-gbp-cpi",
-      "time": "2026-12-16T07:00:00Z",
-      "ccy": "GBP",
-      "kind": "data",
-      "major": true,
-      "window": {
-        "before": 5,
-        "after": 15
-      },
-      "title": {
-        "fr": "Inflation au Royaume-Uni (CPI)",
-        "en": "UK inflation (CPI)"
-      },
-      "short": {
-        "fr": "CPI UK",
-        "en": "UK CPI"
-      },
-      "assets": {
-        "fr": "Paires en GBP (GBP/USD, EUR/GBP…)",
-        "en": "GBP pairs (GBP/USD, EUR/GBP…)"
-      },
-      "explain": {
-        "fr": [
-          {
-            "label": "C’est quoi",
-            "text": "L’évolution des prix à la consommation au Royaume-Uni."
-          },
-          {
-            "label": "Pourquoi ça bouge",
-            "text": "C’est l’un des chiffres que la Banque d’Angleterre surveille le plus pour fixer ses taux : une surprise change les attentes et fait bouger la livre."
-          },
-          {
-            "label": "À savoir",
-            "text": "Plusieurs mesures tombent souvent en même temps : la première réaction peut se retourner si elles se contredisent."
-          }
-        ],
-        "en": [
-          {
-            "label": "What it is",
-            "text": "The change in consumer prices in UK."
-          },
-          {
-            "label": "Why it moves",
-            "text": "It’s one of the figures the Bank of England watches most when setting rates: a surprise shifts expectations and moves the pound."
-          },
-          {
-            "label": "Good to know",
-            "text": "Several measures often land at once: the first move can reverse if they disagree."
-          }
-        ]
-      },
-      "source": [
-        "CPI y/y"
-      ]
-    },
-    {
-      "id": "2026-12-16-1330-usd-retail",
-      "time": "2026-12-16T13:30:00Z",
-      "ccy": "USD",
-      "kind": "data",
-      "major": false,
-      "window": {
-        "before": 5,
-        "after": 15
-      },
-      "title": {
-        "fr": "Ventes au détail US",
-        "en": "US retail sales"
-      },
-      "short": {
-        "fr": "Ventes détail US",
-        "en": "US retail sales"
-      },
-      "assets": {
-        "fr": "Indices US · Or · Paires en USD",
-        "en": "US indices · Gold · USD pairs"
-      },
-      "explain": {
-        "fr": [
-          {
-            "label": "C’est quoi",
-            "text": "L’évolution des dépenses des ménages en magasin et en ligne sur un mois."
-          },
-          {
-            "label": "Pourquoi ça bouge",
-            "text": "La consommation pèse lourd dans l’économie : un chiffre fort ou faible change la vision de la croissance et des taux."
-          },
-          {
-            "label": "À savoir",
-            "text": "La première minute est souvent agitée, surtout si plusieurs chiffres vont dans des sens opposés."
-          }
-        ],
-        "en": [
-          {
-            "label": "What it is",
-            "text": "The monthly change in household spending, in stores and online."
-          },
-          {
-            "label": "Why it moves",
-            "text": "Consumption is a big part of the economy: a strong or weak print changes the outlook for growth and rates."
-          },
-          {
-            "label": "Good to know",
-            "text": "The first minute is often choppy, especially if several figures point in opposite directions."
-          }
-        ]
-      },
-      "source": [
-        "Core Retail Sales m/m",
-        "Retail Sales m/m"
-      ],
-      "note": {
-        "fr": "2 chiffres publiés en même temps : Core Retail Sales m/m, Retail Sales m/m.",
-        "en": "2 figures at once: Core Retail Sales m/m, Retail Sales m/m."
-      }
-    },
-    {
-      "id": "2026-12-16-2145-nzd-gdp",
-      "time": "2026-12-16T21:45:00Z",
-      "ccy": "NZD",
-      "kind": "data",
-      "major": false,
-      "window": {
-        "before": 5,
-        "after": 15
-      },
-      "title": {
-        "fr": "Croissance en Nouvelle-Zélande (PIB)",
-        "en": "New Zealand growth (GDP)"
-      },
-      "short": {
-        "fr": "PIB NZ",
-        "en": "NZ GDP"
-      },
-      "assets": {
-        "fr": "Paires en NZD (NZD/USD, AUD/NZD…)",
-        "en": "NZD pairs (NZD/USD, AUD/NZD…)"
-      },
-      "explain": {
-        "fr": [
-          {
-            "label": "C’est quoi",
-            "text": "La mesure de la croissance de l’économie en Nouvelle-Zélande."
-          },
-          {
-            "label": "Pourquoi ça bouge",
-            "text": "Une surprise change la vision de l’économie et des taux de la banque centrale néo-zélandaise, et donc le dollar néo-zélandais."
+            "text": "Une surprise change la vision de l’économie et des taux de la Banque du Canada, et donc le dollar canadien."
           },
           {
             "label": "À savoir",
@@ -342,11 +46,11 @@
         "en": [
           {
             "label": "What it is",
-            "text": "The measure of economic growth in New Zealand."
+            "text": "The measure of economic growth in Canada."
           },
           {
             "label": "Why it moves",
-            "text": "A surprise changes the view on the economy and on the Reserve Bank of New Zealand’s rates, and so the New Zealand dollar."
+            "text": "A surprise changes the view on the economy and on the Bank of Canada’s rates, and so the Canadian dollar."
           },
           {
             "label": "Good to know",
@@ -355,13 +59,13 @@
         ]
       },
       "source": [
-        "GDP q/q"
+        "GDP m/m"
       ]
     },
     {
-      "id": "2026-12-17-0030-aud-jobs",
-      "time": "2026-12-17T00:30:00Z",
-      "ccy": "AUD",
+      "id": "2026-12-23-1330-usd-pce",
+      "time": "2026-12-23T13:30:00Z",
+      "ccy": "USD",
       "kind": "data",
       "major": true,
       "window": {
@@ -369,252 +73,73 @@
         "after": 15
       },
       "title": {
-        "fr": "Emploi en Australie",
-        "en": "Australia jobs report"
+        "fr": "Inflation US (PCE)",
+        "en": "US inflation (PCE)"
       },
       "short": {
-        "fr": "Emploi AUD",
-        "en": "AUD jobs"
+        "fr": "PCE US",
+        "en": "US PCE"
       },
       "assets": {
-        "fr": "Paires en AUD (AUD/USD, AUD/JPY…)",
-        "en": "AUD pairs (AUD/USD, AUD/JPY…)"
+        "fr": "Indices US · Or · Paires en USD",
+        "en": "US indices · Gold · USD pairs"
       },
       "explain": {
         "fr": [
           {
             "label": "C’est quoi",
-            "text": "Les chiffres de l’emploi en Australie : créations d’emplois, chômage ou salaires selon la publication."
+            "text": "L’évolution des prix payés par les ménages américains, hors alimentation et énergie dans sa version « core »."
           },
           {
             "label": "Pourquoi ça bouge",
-            "text": "La Banque de réserve d’Australie les regarde de près pour décider de ses taux : une surprise fait souvent bouger le dollar australien de façon nette."
+            "text": "C’est l’indicateur d’inflation que la Fed suit en priorité : une surprise fait bouger le dollar, les indices US et l’or."
           },
           {
             "label": "À savoir",
-            "text": "Quand plusieurs chiffres tombent ensemble, la première réaction peut se retourner s’ils se contredisent."
+            "text": "L’inflation CPI, publiée avant, donne souvent une idée du chiffre, mais la première minute peut rester agitée."
           }
         ],
         "en": [
           {
             "label": "What it is",
-            "text": "Employment figures for Australia: job creation, unemployment or wages depending on the release."
+            "text": "The change in prices paid by US households, excluding food and energy in its “core” version."
           },
           {
             "label": "Why it moves",
-            "text": "The Reserve Bank of Australia watches them closely when setting rates: a surprise often moves the Australian dollar sharply."
+            "text": "It’s the Fed’s preferred inflation gauge: a surprise moves the dollar, US indices and gold."
           },
           {
             "label": "Good to know",
-            "text": "When several figures land together, the first move can reverse if they disagree."
+            "text": "CPI, released earlier, often hints at the number, but the first minute can still be choppy."
           }
         ]
       },
       "source": [
-        "Employment Change",
-        "Unemployment Rate"
+        "Core PCE Price Index m/m",
+        "Final GDP q/q"
       ],
       "note": {
-        "fr": "2 chiffres publiés en même temps : Employment Change, Unemployment Rate.",
-        "en": "2 figures at once: Employment Change, Unemployment Rate."
+        "fr": "2 chiffres publiés en même temps : Core PCE Price Index m/m, Final GDP q/q.",
+        "en": "2 figures at once: Core PCE Price Index m/m, Final GDP q/q."
       }
     },
     {
-      "id": "2026-12-17-1200-gbp-rate",
-      "time": "2026-12-17T12:00:00Z",
-      "ccy": "GBP",
-      "kind": "rate",
-      "major": true,
-      "window": {
-        "before": 5,
-        "after": 90
-      },
-      "title": {
-        "fr": "Décision de taux de la Banque d’Angleterre",
-        "en": "BoE rate decision"
-      },
-      "short": {
-        "fr": "Taux BoE",
-        "en": "BoE rates"
-      },
-      "assets": {
-        "fr": "Paires en GBP (GBP/USD, EUR/GBP…)",
-        "en": "GBP pairs (GBP/USD, EUR/GBP…)"
-      },
-      "explain": {
-        "fr": [
-          {
-            "label": "C’est quoi",
-            "text": "La Banque d’Angleterre annonce son taux directeur et publie son communiqué."
-          },
-          {
-            "label": "Pourquoi ça bouge",
-            "text": "C’est l’événement le plus important pour la livre : une surprise sur le taux ou sur le message fait bouger le marché en quelques secondes."
-          },
-          {
-            "label": "À savoir",
-            "text": "Une conférence de presse suit souvent : la volatilité peut revenir pendant l’heure qui suit."
-          }
-        ],
-        "en": [
-          {
-            "label": "What it is",
-            "text": "The Bank of England announces its policy rate and releases its statement."
-          },
-          {
-            "label": "Why it moves",
-            "text": "It’s the biggest event for the pound: a surprise on the rate or the message moves the market within seconds."
-          },
-          {
-            "label": "Good to know",
-            "text": "A press conference often follows: volatility can come back within the next hour."
-          }
-        ]
-      },
-      "source": [
-        "Monetary Policy Summary",
-        "MPC Official Bank Rate Votes",
-        "Official Bank Rate"
-      ],
-      "note": {
-        "fr": "3 chiffres publiés en même temps : Monetary Policy Summary, MPC Official Bank Rate Votes, Official Bank Rate.",
-        "en": "3 figures at once: Monetary Policy Summary, MPC Official Bank Rate Votes, Official Bank Rate."
-      }
-    },
-    {
-      "id": "2026-12-17-1315-eur-rate",
-      "time": "2026-12-17T13:15:00Z",
-      "ccy": "EUR",
-      "kind": "rate",
-      "major": true,
-      "window": {
-        "before": 5,
-        "after": 90
-      },
-      "title": {
-        "fr": "Décision de taux de la BCE",
-        "en": "ECB rate decision"
-      },
-      "short": {
-        "fr": "Taux BCE",
-        "en": "ECB rates"
-      },
-      "assets": {
-        "fr": "Paires en EUR (EUR/USD, EUR/GBP…)",
-        "en": "EUR pairs (EUR/USD, EUR/GBP…)"
-      },
-      "explain": {
-        "fr": [
-          {
-            "label": "C’est quoi",
-            "text": "La BCE annonce son taux directeur et publie son communiqué."
-          },
-          {
-            "label": "Pourquoi ça bouge",
-            "text": "C’est l’événement le plus important pour l’euro : une surprise sur le taux ou sur le message fait bouger le marché en quelques secondes."
-          },
-          {
-            "label": "À savoir",
-            "text": "Une conférence de presse suit souvent : la volatilité peut revenir pendant l’heure qui suit."
-          }
-        ],
-        "en": [
-          {
-            "label": "What it is",
-            "text": "The ECB announces its policy rate and releases its statement."
-          },
-          {
-            "label": "Why it moves",
-            "text": "It’s the biggest event for the euro: a surprise on the rate or the message moves the market within seconds."
-          },
-          {
-            "label": "Good to know",
-            "text": "A press conference often follows: volatility can come back within the next hour."
-          }
-        ]
-      },
-      "source": [
-        "Main Refinancing Rate",
-        "Monetary Policy Statement"
-      ],
-      "note": {
-        "fr": "2 chiffres publiés en même temps : Main Refinancing Rate, Monetary Policy Statement.",
-        "en": "2 figures at once: Main Refinancing Rate, Monetary Policy Statement."
-      }
-    },
-    {
-      "id": "2026-12-17-1345-eur-press",
-      "time": "2026-12-17T13:45:00Z",
-      "ccy": "EUR",
-      "kind": "rate",
-      "major": true,
-      "window": {
-        "before": 5,
-        "after": 90
-      },
-      "title": {
-        "fr": "Conférence de presse de la BCE",
-        "en": "ECB press conference"
-      },
-      "short": {
-        "fr": "Conf. BCE",
-        "en": "ECB presser"
-      },
-      "assets": {
-        "fr": "Paires en EUR (EUR/USD, EUR/GBP…)",
-        "en": "EUR pairs (EUR/USD, EUR/GBP…)"
-      },
-      "explain": {
-        "fr": [
-          {
-            "label": "C’est quoi",
-            "text": "Le patron de la BCE explique la décision de taux et répond aux questions des journalistes."
-          },
-          {
-            "label": "Pourquoi ça bouge",
-            "text": "Le ton compte autant que la décision : une phrase sur la suite peut faire bouger fortement l’euro."
-          },
-          {
-            "label": "À savoir",
-            "text": "La volatilité peut durer toute la conférence, questions comprises."
-          }
-        ],
-        "en": [
-          {
-            "label": "What it is",
-            "text": "The head of the ECB explains the rate decision and takes questions from journalists."
-          },
-          {
-            "label": "Why it moves",
-            "text": "The tone matters as much as the decision: one line about what comes next can move the euro sharply."
-          },
-          {
-            "label": "Good to know",
-            "text": "Volatility can last for the whole conference, Q&A included."
-          }
-        ]
-      },
-      "source": [
-        "ECB Press Conference"
-      ]
-    },
-    {
-      "id": "2026-12-18-0253-jpy-rate",
-      "time": "2026-12-18T02:53:00Z",
+      "id": "2026-12-24-0105-jpy-speech",
+      "time": "2026-12-24T01:05:00Z",
       "ccy": "JPY",
-      "kind": "rate",
-      "major": true,
+      "kind": "speech",
+      "major": false,
       "window": {
         "before": 5,
-        "after": 90
+        "after": null
       },
       "title": {
-        "fr": "Décision de taux de la Banque du Japon",
-        "en": "BoJ rate decision"
+        "fr": "Discours · BoJ (Ueda)",
+        "en": "Speech · BoJ (Ueda)"
       },
       "short": {
-        "fr": "Taux BoJ",
-        "en": "BoJ rates"
+        "fr": "BoJ (Ueda)",
+        "en": "BoJ (Ueda)"
       },
       "assets": {
         "fr": "Paires en JPY (USD/JPY, EUR/JPY…)",
@@ -624,99 +149,185 @@
         "fr": [
           {
             "label": "C’est quoi",
-            "text": "La Banque du Japon annonce son taux directeur et publie son communiqué."
+            "text": "Une prise de parole publique d’un dirigeant de la Banque du Japon."
           },
           {
             "label": "Pourquoi ça bouge",
-            "text": "C’est l’événement le plus important pour le yen : une surprise sur le taux ou sur le message fait bouger le marché en quelques secondes."
+            "text": "Le marché guette le moindre indice sur les prochaines décisions de taux : une seule phrase peut faire bouger le yen."
           },
           {
             "label": "À savoir",
-            "text": "Une conférence de presse suit souvent : la volatilité peut revenir pendant l’heure qui suit."
+            "text": "Contrairement à une stat, on ne sait pas à quelle minute arrive la phrase qui compte, questions comprises."
           }
         ],
         "en": [
           {
             "label": "What it is",
-            "text": "The Bank of Japan announces its policy rate and releases its statement."
+            "text": "A public appearance by a the Bank of Japan policymaker."
           },
           {
             "label": "Why it moves",
-            "text": "It’s the biggest event for the yen: a surprise on the rate or the message moves the market within seconds."
+            "text": "Markets look for any hint about the next rate decisions: a single line can move the yen."
           },
           {
             "label": "Good to know",
-            "text": "A press conference often follows: volatility can come back within the next hour."
+            "text": "Unlike a data release, you don’t know which minute the key line will come, Q&A included."
           }
         ]
       },
       "source": [
-        "BOJ Policy Rate",
-        "Monetary Policy Statement"
-      ],
-      "note": {
-        "fr": "2 chiffres publiés en même temps : BOJ Policy Rate, Monetary Policy Statement.",
-        "en": "2 figures at once: BOJ Policy Rate, Monetary Policy Statement."
-      }
-    },
-    {
-      "id": "2026-12-18-0630-jpy-press",
-      "time": "2026-12-18T06:30:00Z",
-      "ccy": "JPY",
-      "kind": "rate",
-      "major": true,
-      "window": {
-        "before": 5,
-        "after": 90
-      },
-      "title": {
-        "fr": "Conférence de presse de la Banque du Japon",
-        "en": "BoJ press conference"
-      },
-      "short": {
-        "fr": "Conf. BoJ",
-        "en": "BoJ presser"
-      },
-      "assets": {
-        "fr": "Paires en JPY (USD/JPY, EUR/JPY…)",
-        "en": "JPY pairs (USD/JPY, EUR/JPY…)"
-      },
-      "explain": {
-        "fr": [
-          {
-            "label": "C’est quoi",
-            "text": "Le patron de la Banque du Japon explique la décision de taux et répond aux questions des journalistes."
-          },
-          {
-            "label": "Pourquoi ça bouge",
-            "text": "Le ton compte autant que la décision : une phrase sur la suite peut faire bouger fortement le yen."
-          },
-          {
-            "label": "À savoir",
-            "text": "La volatilité peut durer toute la conférence, questions comprises."
-          }
-        ],
-        "en": [
-          {
-            "label": "What it is",
-            "text": "The head of the Bank of Japan explains the rate decision and takes questions from journalists."
-          },
-          {
-            "label": "Why it moves",
-            "text": "The tone matters as much as the decision: one line about what comes next can move the yen sharply."
-          },
-          {
-            "label": "Good to know",
-            "text": "Volatility can last for the whole conference, Q&A included."
-          }
-        ]
-      },
-      "source": [
-        "BOJ Press Conference"
+        "BOJ Gov Ueda Speaks"
       ]
     }
   ],
   "notes": [
+    {
+      "id": "2026-12-24-eur-holiday",
+      "date": "2026-12-24",
+      "ccy": "EUR",
+      "closed": false,
+      "short": false,
+      "kind": {
+        "fr": "Férié zone euro",
+        "en": "Eurozone holiday"
+      },
+      "title": {
+        "fr": "Jour férié en zone euro",
+        "en": "Eurozone bank holiday"
+      },
+      "sub": {
+        "fr": "Banques fermées · liquidité plus faible sur les paires en EUR",
+        "en": "Banks closed · thinner liquidity on EUR pairs"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "Un jour férié en zone euro : les banques et souvent la bourse locale sont fermées."
+          },
+          {
+            "label": "Ce que ça change",
+            "text": "Moins d’acteurs sur le marché : les paires en EUR sont plus calmes, avec parfois des spreads plus larges."
+          },
+          {
+            "label": "À savoir",
+            "text": "Les annonces de ce pays sont rares ce jour-là."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "A public holiday in Eurozone: banks and often the local exchange are closed."
+          },
+          {
+            "label": "What it changes",
+            "text": "Fewer participants: EUR pairs are quieter, sometimes with wider spreads."
+          },
+          {
+            "label": "Good to know",
+            "text": "Releases from this country are rare on that day."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-24-nzd-holiday",
+      "date": "2026-12-24",
+      "ccy": "NZD",
+      "closed": false,
+      "short": false,
+      "kind": {
+        "fr": "Férié NZ",
+        "en": "NZ holiday"
+      },
+      "title": {
+        "fr": "Jour férié en Nouvelle-Zélande",
+        "en": "New Zealand bank holiday"
+      },
+      "sub": {
+        "fr": "Banques fermées · liquidité plus faible sur les paires en NZD",
+        "en": "Banks closed · thinner liquidity on NZD pairs"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "Un jour férié en Nouvelle-Zélande : les banques et souvent la bourse locale sont fermées."
+          },
+          {
+            "label": "Ce que ça change",
+            "text": "Moins d’acteurs sur le marché : les paires en NZD sont plus calmes, avec parfois des spreads plus larges."
+          },
+          {
+            "label": "À savoir",
+            "text": "Les annonces de ce pays sont rares ce jour-là."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "A public holiday in New Zealand: banks and often the local exchange are closed."
+          },
+          {
+            "label": "What it changes",
+            "text": "Fewer participants: NZD pairs are quieter, sometimes with wider spreads."
+          },
+          {
+            "label": "Good to know",
+            "text": "Releases from this country are rare on that day."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-24-aud-holiday",
+      "date": "2026-12-24",
+      "ccy": "AUD",
+      "closed": false,
+      "short": false,
+      "kind": {
+        "fr": "Férié AUD",
+        "en": "AUD holiday"
+      },
+      "title": {
+        "fr": "Jour férié en Australie",
+        "en": "Australia bank holiday"
+      },
+      "sub": {
+        "fr": "Banques fermées · liquidité plus faible sur les paires en AUD",
+        "en": "Banks closed · thinner liquidity on AUD pairs"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "Un jour férié en Australie : les banques et souvent la bourse locale sont fermées."
+          },
+          {
+            "label": "Ce que ça change",
+            "text": "Moins d’acteurs sur le marché : les paires en AUD sont plus calmes, avec parfois des spreads plus larges."
+          },
+          {
+            "label": "À savoir",
+            "text": "Les annonces de ce pays sont rares ce jour-là."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "A public holiday in Australia: banks and often the local exchange are closed."
+          },
+          {
+            "label": "What it changes",
+            "text": "Fewer participants: AUD pairs are quieter, sometimes with wider spreads."
+          },
+          {
+            "label": "Good to know",
+            "text": "Releases from this country are rare on that day."
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-24-usd-early-close",
       "time": "2026-12-24T18:00:00Z",
@@ -779,6 +390,251 @@
       "title": {
         "fr": "Noël",
         "en": "Christmas"
+      },
+      "sub": {
+        "fr": "Bourses US fermées · forex et or : très peu de volume",
+        "en": "US exchanges closed · FX and gold: very thin volume"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "Un jour férié aux États-Unis : les bourses américaines sont fermées toute la journée."
+          },
+          {
+            "label": "Ce que ça change",
+            "text": "Le forex et l’or restent cotés, mais sans la plupart des acteurs américains : très peu de volume pendant la session de New York."
+          },
+          {
+            "label": "À savoir",
+            "text": "Peu de volume veut dire des spreads plus larges et des mouvements parfois erratiques."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "A US public holiday: US exchanges are closed all day."
+          },
+          {
+            "label": "What it changes",
+            "text": "FX and gold still trade, but without most US participants: very thin volume during the New York session."
+          },
+          {
+            "label": "Good to know",
+            "text": "Thin volume means wider spreads and sometimes erratic moves."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-25-chf-holiday",
+      "date": "2026-12-25",
+      "ccy": "CHF",
+      "closed": false,
+      "short": false,
+      "kind": {
+        "fr": "Férié Suisse",
+        "en": "Swiss holiday"
+      },
+      "title": {
+        "fr": "Jour férié en Suisse",
+        "en": "Switzerland bank holiday"
+      },
+      "sub": {
+        "fr": "Banques fermées · liquidité plus faible sur les paires en CHF",
+        "en": "Banks closed · thinner liquidity on CHF pairs"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "Un jour férié en Suisse : les banques et souvent la bourse locale sont fermées."
+          },
+          {
+            "label": "Ce que ça change",
+            "text": "Moins d’acteurs sur le marché : les paires en CHF sont plus calmes, avec parfois des spreads plus larges."
+          },
+          {
+            "label": "À savoir",
+            "text": "Les annonces de ce pays sont rares ce jour-là."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "A public holiday in Switzerland: banks and often the local exchange are closed."
+          },
+          {
+            "label": "What it changes",
+            "text": "Fewer participants: CHF pairs are quieter, sometimes with wider spreads."
+          },
+          {
+            "label": "Good to know",
+            "text": "Releases from this country are rare on that day."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-25-eur-holiday",
+      "date": "2026-12-25",
+      "ccy": "EUR",
+      "closed": false,
+      "short": false,
+      "kind": {
+        "fr": "Férié zone euro",
+        "en": "Eurozone holiday"
+      },
+      "title": {
+        "fr": "Jour férié en zone euro",
+        "en": "Eurozone bank holiday"
+      },
+      "sub": {
+        "fr": "Banques fermées · liquidité plus faible sur les paires en EUR",
+        "en": "Banks closed · thinner liquidity on EUR pairs"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "Un jour férié en zone euro : les banques et souvent la bourse locale sont fermées."
+          },
+          {
+            "label": "Ce que ça change",
+            "text": "Moins d’acteurs sur le marché : les paires en EUR sont plus calmes, avec parfois des spreads plus larges."
+          },
+          {
+            "label": "À savoir",
+            "text": "Les annonces de ce pays sont rares ce jour-là."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "A public holiday in Eurozone: banks and often the local exchange are closed."
+          },
+          {
+            "label": "What it changes",
+            "text": "Fewer participants: EUR pairs are quieter, sometimes with wider spreads."
+          },
+          {
+            "label": "Good to know",
+            "text": "Releases from this country are rare on that day."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-25-gbp-holiday",
+      "date": "2026-12-25",
+      "ccy": "GBP",
+      "closed": false,
+      "short": false,
+      "kind": {
+        "fr": "Férié UK",
+        "en": "UK holiday"
+      },
+      "title": {
+        "fr": "Jour férié au Royaume-Uni",
+        "en": "UK bank holiday"
+      },
+      "sub": {
+        "fr": "Banques fermées · liquidité plus faible sur les paires en GBP",
+        "en": "Banks closed · thinner liquidity on GBP pairs"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "Un jour férié au Royaume-Uni : les banques et souvent la bourse locale sont fermées."
+          },
+          {
+            "label": "Ce que ça change",
+            "text": "Moins d’acteurs sur le marché : les paires en GBP sont plus calmes, avec parfois des spreads plus larges."
+          },
+          {
+            "label": "À savoir",
+            "text": "Les annonces de ce pays sont rares ce jour-là."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "A public holiday in UK: banks and often the local exchange are closed."
+          },
+          {
+            "label": "What it changes",
+            "text": "Fewer participants: GBP pairs are quieter, sometimes with wider spreads."
+          },
+          {
+            "label": "Good to know",
+            "text": "Releases from this country are rare on that day."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-25-cad-holiday",
+      "date": "2026-12-25",
+      "ccy": "CAD",
+      "closed": false,
+      "short": false,
+      "kind": {
+        "fr": "Férié Canada",
+        "en": "Canada holiday"
+      },
+      "title": {
+        "fr": "Jour férié au Canada",
+        "en": "Canada bank holiday"
+      },
+      "sub": {
+        "fr": "Banques fermées · liquidité plus faible sur les paires en CAD",
+        "en": "Banks closed · thinner liquidity on CAD pairs"
+      },
+      "explain": {
+        "fr": [
+          {
+            "label": "C’est quoi",
+            "text": "Un jour férié au Canada : les banques et souvent la bourse locale sont fermées."
+          },
+          {
+            "label": "Ce que ça change",
+            "text": "Moins d’acteurs sur le marché : les paires en CAD sont plus calmes, avec parfois des spreads plus larges."
+          },
+          {
+            "label": "À savoir",
+            "text": "Les annonces de ce pays sont rares ce jour-là."
+          }
+        ],
+        "en": [
+          {
+            "label": "What it is",
+            "text": "A public holiday in Canada: banks and often the local exchange are closed."
+          },
+          {
+            "label": "What it changes",
+            "text": "Fewer participants: CAD pairs are quieter, sometimes with wider spreads."
+          },
+          {
+            "label": "Good to know",
+            "text": "Releases from this country are rare on that day."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-01-usd-closed",
+      "date": "2027-01-01",
+      "ccy": "USD",
+      "closed": true,
+      "short": false,
+      "kind": {
+        "fr": "Férié US",
+        "en": "US holiday"
+      },
+      "title": {
+        "fr": "Jour de l’an",
+        "en": "New Year’s Day"
       },
       "sub": {
         "fr": "Bourses US fermées · forex et or : très peu de volume",
