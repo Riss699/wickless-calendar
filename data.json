@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T08:11:17Z",
+  "generatedAt": "2026-12-24T08:52:30Z",
   "coverage": {
     "from": "2026-12-20",
     "to": "2026-12-25"
@@ -124,8 +124,8 @@
       }
     },
     {
-      "id": "2026-12-24-0105-jpy-speech",
-      "time": "2026-12-24T01:05:00Z",
+      "id": "2026-12-24-0344-jpy-speech",
+      "time": "2026-12-24T03:44:00Z",
       "ccy": "JPY",
       "kind": "speech",
       "major": false,
